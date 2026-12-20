@@ -125,7 +125,7 @@ if (form) {
 
     renderMessages(
       messagesBox,
-      [`Welcome to Iron Peak Fitness, ${nameVal}! (${getPlanPrice(planSelect.value)})`],
+      [`Welcome to Flow Gym, ${nameVal}! (${getPlanPrice(planSelect.value)})`],
       "success"
     );
     form.reset();
