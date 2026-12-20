@@ -143,12 +143,6 @@ const slides = [
 ];
 let slideIndex = 0;
 
-renderMessages(
-      messagesBox,
-      [`Welcome to Flow Gym, ${nameVal}! (${getPlanPrice(planVal)})`],
-      "success"
-    );
-
 const slideImg = document.getElementById("slide-image");
 const slideCaption = document.getElementById("slide-caption");
 const prevBtn = document.getElementById("prev-slide");
